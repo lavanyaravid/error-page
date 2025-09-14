@@ -1,0 +1,45 @@
+header{
+    height:100px;
+    font-size:20px;
+    padding-left:60px;
+    padding-top:50px;
+    font-family: "Inconsolata", monospace;
+    font-stretch:extra-condensed;
+    font-weight:bold;
+}
+div{
+    width:49%;
+    display:inline-block;
+    vertical-align: top;
+}
+img{
+    width:300px;
+    float:right;
+    margin-right:30px;
+}
+main{
+    font-family: "Space Mono", monospace;
+    height:230px;
+}
+h2{
+    font-size:40px;
+    font-weight:bold;
+    line-height:1.5em;
+    color:#333333
+}
+footer{
+    font-size:20px;
+    text-align:center;
+    color:gray;
+    
+}
+button{
+    background-color:#333;
+    border:none;
+    color:white;
+    text-transform:uppercase;
+    padding:15px;
+    font-size:10px;
+    margin-top:20px;
+
+}
